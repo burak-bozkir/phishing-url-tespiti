@@ -1,0 +1,10 @@
+# Yerel ortam
+.venv/
+.vscode/
+__pycache__/
+.ipynb_checkpoints/
+
+# Repoya dahil edilmeyen proje dosyaları
+teslim/
+anlatim.html
+asama1_proje_tanim_formu.md
