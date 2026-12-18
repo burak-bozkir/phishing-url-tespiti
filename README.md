@@ -4,9 +4,6 @@
 
 Bir URL'nin yalnızca yazılışından elde edilen yapısal özellikler kullanılarak bağlantının **phishing (oltalama)** mı **güvenli** mi olduğunu tahmin eden, yorumlanabilir bir makine öğrenmesi modeli.
 
-**TNC Group / Software Persona — Yapay Zeka Mesleki Gelişim Programı, Basitleştirilmiş Python Eğitimi, 1. Proje**
-Hazırlayan: Burak Bozkır · Kasım 2026
-
 | | |
 |---|---|
 | **Model** | `DecisionTreeClassifier` (scikit-learn) |
